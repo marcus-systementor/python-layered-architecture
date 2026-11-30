@@ -1,0 +1,4 @@
+SQLAlchemy==2.0.55
+mysql-connector-python==26.10.0
+pytest>=8.3,<10
+python-dotenv>=1.0.1,<2
